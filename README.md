@@ -1,0 +1,1 @@
+# Laboratory-Work-5---Applying-DAX-Fundamentals-in-Power-BI-From-Measures-to-Contextual-Analysis
